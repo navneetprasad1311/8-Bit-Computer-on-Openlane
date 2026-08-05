@@ -4,6 +4,8 @@
 
 # RTL-to-GDSII Implementation — `cpu_top` (OpenLane)
 
+![GDS](https://github.com/navneetprasad1311/8-Bit-Computer-on-Openlane/blob/main/opencomp/reports/results/final/render.png)
+
 **Flow:** OpenLane &nbsp;|&nbsp; **PDK:** SkyWater SKY130 (`sky130A`) &nbsp;|&nbsp; **Standard Cell Library:** `sky130_fd_sc_hd`
 
 ---
