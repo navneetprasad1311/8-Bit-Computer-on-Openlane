@@ -1,0 +1,26 @@
+
+59. Printing statistics.
+
+=== cpu_top ===
+
+   Number of wires:                813
+   Number of wire bits:            991
+   Number of public wires:          49
+   Number of public wire bits:     227
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                973
+     $_ANDNOT_                     202
+     $_AND_                        130
+     $_DFFE_PN0N_                    9
+     $_DFFE_PN0P_                  176
+     $_MUX_                         82
+     $_NAND_                        31
+     $_NOR_                         38
+     $_NOT_                         27
+     $_ORNOT_                       48
+     $_OR_                         196
+     $_XNOR_                         8
+     $_XOR_                         26
+

@@ -1,0 +1,259 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1785840746
+<< obsli1 >>
+rect 2024 2159 31924 31569
+<< obsm1 >>
+rect 1210 2128 32370 31600
+<< metal2 >>
+rect 5722 33200 5778 34000
+rect 16946 33200 17002 34000
+rect 28170 33200 28226 34000
+<< obsm2 >>
+rect 1214 33144 5666 33266
+rect 5834 33144 16890 33266
+rect 17058 33144 28114 33266
+rect 28282 33144 32366 33266
+rect 1214 1663 32366 33144
+<< metal3 >>
+rect 0 32104 800 32224
+rect 33200 31016 34000 31136
+rect 0 29928 800 30048
+rect 33200 28840 34000 28960
+rect 0 27752 800 27872
+rect 33200 26664 34000 26784
+rect 0 25576 800 25696
+rect 33200 24488 34000 24608
+rect 0 23400 800 23520
+rect 33200 22312 34000 22432
+rect 0 21224 800 21344
+rect 33200 20136 34000 20256
+rect 0 19048 800 19168
+rect 33200 17960 34000 18080
+rect 0 16872 800 16992
+rect 33200 15784 34000 15904
+rect 0 14696 800 14816
+rect 33200 13608 34000 13728
+rect 0 12520 800 12640
+rect 33200 11432 34000 11552
+rect 0 10344 800 10464
+rect 33200 9256 34000 9376
+rect 0 8168 800 8288
+rect 33200 7080 34000 7200
+rect 0 5992 800 6112
+rect 33200 4904 34000 5024
+rect 0 3816 800 3936
+rect 33200 2728 34000 2848
+rect 0 1640 800 1760
+<< obsm3 >>
+rect 880 32024 33200 32197
+rect 800 31216 33200 32024
+rect 800 30936 33120 31216
+rect 800 30128 33200 30936
+rect 880 29848 33200 30128
+rect 800 29040 33200 29848
+rect 800 28760 33120 29040
+rect 800 27952 33200 28760
+rect 880 27672 33200 27952
+rect 800 26864 33200 27672
+rect 800 26584 33120 26864
+rect 800 25776 33200 26584
+rect 880 25496 33200 25776
+rect 800 24688 33200 25496
+rect 800 24408 33120 24688
+rect 800 23600 33200 24408
+rect 880 23320 33200 23600
+rect 800 22512 33200 23320
+rect 800 22232 33120 22512
+rect 800 21424 33200 22232
+rect 880 21144 33200 21424
+rect 800 20336 33200 21144
+rect 800 20056 33120 20336
+rect 800 19248 33200 20056
+rect 880 18968 33200 19248
+rect 800 18160 33200 18968
+rect 800 17880 33120 18160
+rect 800 17072 33200 17880
+rect 880 16792 33200 17072
+rect 800 15984 33200 16792
+rect 800 15704 33120 15984
+rect 800 14896 33200 15704
+rect 880 14616 33200 14896
+rect 800 13808 33200 14616
+rect 800 13528 33120 13808
+rect 800 12720 33200 13528
+rect 880 12440 33200 12720
+rect 800 11632 33200 12440
+rect 800 11352 33120 11632
+rect 800 10544 33200 11352
+rect 880 10264 33200 10544
+rect 800 9456 33200 10264
+rect 800 9176 33120 9456
+rect 800 8368 33200 9176
+rect 880 8088 33200 8368
+rect 800 7280 33200 8088
+rect 800 7000 33120 7280
+rect 800 6192 33200 7000
+rect 880 5912 33200 6192
+rect 800 5104 33200 5912
+rect 800 4824 33120 5104
+rect 800 4016 33200 4824
+rect 880 3736 33200 4016
+rect 800 2928 33200 3736
+rect 800 2648 33120 2928
+rect 800 1840 33200 2648
+rect 880 1667 33200 1840
+<< metal4 >>
+rect 444 596 1064 33132
+rect 1404 1556 2024 32172
+rect 5601 596 5921 33132
+rect 6261 596 6581 33132
+rect 13076 596 13396 33132
+rect 13736 596 14056 33132
+rect 20551 596 20871 33132
+rect 21211 596 21531 33132
+rect 28026 596 28346 33132
+rect 28686 596 29006 33132
+rect 31924 1556 32544 32172
+rect 32884 596 33504 33132
+<< obsm4 >>
+rect 6131 3979 6181 29069
+rect 6661 3979 12996 29069
+rect 13476 3979 13656 29069
+rect 14136 3979 18893 29069
+<< metal5 >>
+rect 444 32512 33504 33132
+rect 1404 31552 32544 32172
+rect 444 28380 33504 28700
+rect 444 27720 33504 28040
+rect 444 21036 33504 21356
+rect 444 20376 33504 20696
+rect 444 13692 33504 14012
+rect 444 13032 33504 13352
+rect 444 6348 33504 6668
+rect 444 5688 33504 6008
+rect 1404 1556 32544 2176
+rect 444 596 33504 1216
+<< labels >>
+rlabel metal2 s 28170 33200 28226 34000 6 RAM_rst
+port 1 nsew signal input
+rlabel metal2 s 5722 33200 5778 34000 6 clk
+port 2 nsew signal input
+rlabel metal3 s 0 16872 800 16992 6 enter_data[0]
+port 3 nsew signal input
+rlabel metal3 s 0 19048 800 19168 6 enter_data[1]
+port 4 nsew signal input
+rlabel metal3 s 0 21224 800 21344 6 enter_data[2]
+port 5 nsew signal input
+rlabel metal3 s 0 23400 800 23520 6 enter_data[3]
+port 6 nsew signal input
+rlabel metal3 s 0 25576 800 25696 6 enter_data[4]
+port 7 nsew signal input
+rlabel metal3 s 0 27752 800 27872 6 enter_data[5]
+port 8 nsew signal input
+rlabel metal3 s 0 29928 800 30048 6 enter_data[6]
+port 9 nsew signal input
+rlabel metal3 s 0 32104 800 32224 6 enter_data[7]
+port 10 nsew signal input
+rlabel metal3 s 33200 31016 34000 31136 6 halt
+port 11 nsew signal output
+rlabel metal3 s 0 5992 800 6112 6 inp_loaded
+port 12 nsew signal input
+rlabel metal3 s 33200 2728 34000 2848 6 inp_req
+port 13 nsew signal output
+rlabel metal3 s 0 3816 800 3936 6 load_btn
+port 14 nsew signal input
+rlabel metal3 s 33200 13608 34000 13728 6 out_display[0]
+port 15 nsew signal output
+rlabel metal3 s 33200 15784 34000 15904 6 out_display[1]
+port 16 nsew signal output
+rlabel metal3 s 33200 17960 34000 18080 6 out_display[2]
+port 17 nsew signal output
+rlabel metal3 s 33200 20136 34000 20256 6 out_display[3]
+port 18 nsew signal output
+rlabel metal3 s 33200 22312 34000 22432 6 out_display[4]
+port 19 nsew signal output
+rlabel metal3 s 33200 24488 34000 24608 6 out_display[5]
+port 20 nsew signal output
+rlabel metal3 s 33200 26664 34000 26784 6 out_display[6]
+port 21 nsew signal output
+rlabel metal3 s 33200 28840 34000 28960 6 out_display[7]
+port 22 nsew signal output
+rlabel metal3 s 33200 4904 34000 5024 6 pc_disp[0]
+port 23 nsew signal output
+rlabel metal3 s 33200 7080 34000 7200 6 pc_disp[1]
+port 24 nsew signal output
+rlabel metal3 s 33200 9256 34000 9376 6 pc_disp[2]
+port 25 nsew signal output
+rlabel metal3 s 33200 11432 34000 11552 6 pc_disp[3]
+port 26 nsew signal output
+rlabel metal2 s 16946 33200 17002 34000 6 reset
+port 27 nsew signal input
+rlabel metal3 s 0 1640 800 1760 6 start
+port 28 nsew signal input
+rlabel metal3 s 0 8168 800 8288 6 sw_addr[0]
+port 29 nsew signal input
+rlabel metal3 s 0 10344 800 10464 6 sw_addr[1]
+port 30 nsew signal input
+rlabel metal3 s 0 12520 800 12640 6 sw_addr[2]
+port 31 nsew signal input
+rlabel metal3 s 0 14696 800 14816 6 sw_addr[3]
+port 32 nsew signal input
+rlabel metal4 s 1404 1556 2024 32172 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 1404 1556 32544 2176 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 1404 31552 32544 32172 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 31924 1556 32544 32172 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 5601 596 5921 33132 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 13076 596 13396 33132 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 20551 596 20871 33132 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 28026 596 28346 33132 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 444 5688 33504 6008 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 444 13032 33504 13352 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 444 20376 33504 20696 6 vdd
+port 33 nsew power bidirectional
+rlabel metal5 s 444 27720 33504 28040 6 vdd
+port 33 nsew power bidirectional
+rlabel metal4 s 444 596 1064 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 596 33504 1216 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 32512 33504 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal4 s 32884 596 33504 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal4 s 6261 596 6581 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal4 s 13736 596 14056 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal4 s 21211 596 21531 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal4 s 28686 596 29006 33132 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 6348 33504 6668 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 13692 33504 14012 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 21036 33504 21356 6 vss
+port 34 nsew ground bidirectional
+rlabel metal5 s 444 28380 33504 28700 6 vss
+port 34 nsew ground bidirectional
+<< properties >>
+string FIXED_BBOX 0 0 34000 34000
+string LEFclass BLOCK
+string LEFview TRUE
+string GDS_END 3350086
+string GDS_FILE /home/navneet/Desktop/opencomp/runs/RUN_2026.08.04_10.50.20/results/signoff/cpu_top.magic.gds
+string GDS_START 615344
+<< end >>
+

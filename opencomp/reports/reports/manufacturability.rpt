@@ -1,0 +1,19 @@
+Design Name: cpu_top
+Run Directory: /home/navneet/Desktop/opencomp/runs/RUN_2026.08.04_10.50.20
+----------------------------------------
+
+Magic DRC Summary:
+Source: /home/navneet/Desktop/opencomp/runs/RUN_2026.08.04_10.50.20/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /home/navneet/Desktop/opencomp/runs/RUN_2026.08.04_10.50.20/logs/signoff/42-cpu_top.lef.lvs.log
+Number of nets: 1186                       |Number of nets: 1186                       
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /home/navneet/Desktop/opencomp/runs/RUN_2026.08.04_10.50.20/logs/signoff/44-arc.log
+Pin violations: 0
+Net violations: 0

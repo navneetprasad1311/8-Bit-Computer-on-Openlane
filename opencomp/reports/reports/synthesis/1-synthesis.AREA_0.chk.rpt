@@ -1,0 +1,18 @@
+
+72. Executing CHECK pass (checking for obvious problems).
+Checking module cpu_top...
+Warning: Wire cpu_top.\pc_disp [3] is used but has no driver.
+Warning: Wire cpu_top.\pc_disp [2] is used but has no driver.
+Warning: Wire cpu_top.\pc_disp [1] is used but has no driver.
+Warning: Wire cpu_top.\pc_disp [0] is used but has no driver.
+Warning: Wire cpu_top.\out_display [7] is used but has no driver.
+Warning: Wire cpu_top.\out_display [6] is used but has no driver.
+Warning: Wire cpu_top.\out_display [5] is used but has no driver.
+Warning: Wire cpu_top.\out_display [4] is used but has no driver.
+Warning: Wire cpu_top.\out_display [3] is used but has no driver.
+Warning: Wire cpu_top.\out_display [2] is used but has no driver.
+Warning: Wire cpu_top.\out_display [1] is used but has no driver.
+Warning: Wire cpu_top.\out_display [0] is used but has no driver.
+Warning: Wire cpu_top.\inp_req is used but has no driver.
+Warning: Wire cpu_top.\halt is used but has no driver.
+Found and reported 14 problems.
