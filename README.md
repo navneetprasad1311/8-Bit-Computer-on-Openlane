@@ -228,7 +228,24 @@ This run reports a single signoff timing corner. No multi-corner PVT sweep is pr
 ## 7. Directory Structure
 
 ```
-
+opencomp/
+├── RTL source files (*.v)
+├── config.json
+├── cons/
+│   ├── signoff.sdc
+│   └── pin_order.cfg
+└── reports/
+    ├── reports/
+    │   ├── synthesis/
+    │   ├── floorplan/
+    │   ├── placement/
+    │   ├── cts/
+    │   ├── routing/
+    │   ├── signoff/
+    │   └── metrics.csv
+    └── results/
+        ├── intermediate databases (DEF/ODB)
+        └── final outputs (GDS, LEF, LIB, SPEF, SDF, Verilog, SPICE, Render)
 ```
 
 ---
@@ -242,4 +259,3 @@ This run reports a single signoff timing corner. No multi-corner PVT sweep is pr
 - Netgen — LVS: http://opencircuitdesign.com/netgen/
 - SkyWater SKY130 PDK: https://github.com/google/skywater-pdk
 
-> M. Shalan and T. Edwards, "Building OpenLANE: A 130nm OpenROAD-based Tapeout-Proven Flow," *ICCAD*, 2020.
